@@ -112,6 +112,18 @@ npm run pack:check
 
 Tests use synthetic inputs, independent checksum checks, generated cases, strict malformed-input cases, and ESM/CommonJS smoke checks. CI tests Node.js 18, 22, and 24; it does not automatically publish to npm or deploy a website.
 
+## Web Tools & Reference Guides
+
+Browser-based utilities and public field references maintained alongside this library:
+
+| Resource | Purpose | URL |
+| :--- | :--- | :--- |
+| **Free IMEI Format, Luhn & TAC Tool** | Instant browser check for 15-digit IMEI validity and TAC structure (no live carrier query) | https://iunlockmobile.com/tools/imei-luhn-tac-validator |
+| **Apple Part Number Decoder** | Decode `M/F/N/P` prefixes and regional suffixes (`LL/A`, `C/A`, `B/A`, `J/A`, `CH/A`) | https://iunlockmobile.com/tools/apple-model-number-decoder |
+| **Public Sample IMEI Reports** | Compare actual field labels returned by Carrier Lite, Carrier Pro, Max Info, and GSMA Blacklist reports | https://iunlockmobile.com/samples/imei-reports |
+| **Blacklisted vs. Carrier-Locked Guide** | Explains why GSMA blacklist entries cannot be removed by a SIM/carrier unlock | https://iunlockmobile.com/articles/blacklisted-iphone-unlock-carrier-lock-difference |
+| **US Carrier Unlock & Eligibility Hub** | Official carrier unlock rules and supported clean factory unlock checks | https://iunlockmobile.com/services/unlock/us |
+
 ## ผู้ดูแล / Maintainer
 
 ดูแลโดย [iUnlockMobile](https://iunlockmobile.com/) อ่านคำอธิบายว่า identifiers ไม่สามารถยืนยัน carrier lock ได้เองใน [How to find the carrier on an iPhone before unlocking](https://iunlockmobile.com/articles/how-to-find-carrier-on-iphone-before-unlock) ลิงก์นี้เป็นข้อมูลประกอบการใช้งาน ไม่ใช่ข้อกำหนดว่าต้องซื้อบริการหรือให้ backlink เมื่อใช้แพ็กเกจ
